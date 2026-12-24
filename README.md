@@ -26,7 +26,7 @@ Actualmente curso la Maestría en Gestión de TI y profundizo en Python para an�
 | Proyecto | De qué trata | Tecnologías |
 | --- | --- | --- |
 | [FundamentosProgramacion](https://github.com/AugustoAH/FundamentosProgramacion) | Curso de Python: apuntes, ejercicios, talleres, juegos, manejo de archivos, Excel y análisis de datos | Python, pandas, Matplotlib, openpyxl |
-| [conexionSerialJava](https://github.com/AugustoAH/conexionSerialJava) | Control de un LED en Arduino desde Java por puerto serial | Java 25, Maven, jSerialComm |
+| [conexionSerialJava](https://github.com/AugustoAH/conexionSerialJava) | Aplicación de escritorio en Java para controlar un LED en Arduino por puerto serial | Java 25, Maven, jSerialComm |
 | [MineriaTextosPython](https://github.com/AugustoAH/MineriaTextosPython) | Primeros ejercicios con listas y cadenas, como base para minería de textos | Python |
 
 ## Áreas de trabajo
